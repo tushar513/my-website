@@ -11,3 +11,5 @@ A very simple web page I run on my own Linux web server.
 
 - I learned basics of Linux
 - And basics of Git and Github
+
+Made by Tushar
